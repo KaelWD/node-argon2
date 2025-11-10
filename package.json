@@ -43,7 +43,7 @@
   "devDependencies": {
     "@biomejs/biome": "2.3.1",
     "@tsconfig/node24": "24.0.1",
-    "@types/node": "24.9.1",
+    "@types/node": "24.10.0",
     "@types/phc__format": "^1.0.1",
     "tsdown": "^0.15.11",
     "typescript": "5.9.3",
