@@ -41,7 +41,7 @@
     "@phc/format": "^1.0.0"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.3.1",
+    "@biomejs/biome": "2.3.4",
     "@tsconfig/node24": "24.0.1",
     "@types/node": "24.9.1",
     "@types/phc__format": "^1.0.1",
