@@ -45,7 +45,7 @@
     "@tsconfig/node24": "24.0.1",
     "@types/node": "24.9.1",
     "@types/phc__format": "^1.0.1",
-    "tsdown": "^0.15.11",
+    "tsdown": "^0.16.8",
     "typescript": "5.9.3",
     "vitest": "^4.0.4"
   },
